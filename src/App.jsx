@@ -5,9 +5,9 @@ import Footer from "./components/Footer";
 
 import Home from "./pages/Home";
 import Properties from "./pages/Properties";
-import Agents from "./pages/Agents";
+import Agents from "./pages/AgentsPage";
 import Services from "./pages/Services";
-import Contact from "./pages/Contact";
+import Contact from "./pages/ContactPaget";
 
 function App() {
   return (

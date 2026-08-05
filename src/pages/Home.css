@@ -5,7 +5,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 80px 8%;
-  background: #f8f9fa;
+  background:aqua;
   flex-wrap: wrap;
   gap: 40px;
 }
@@ -58,7 +58,7 @@
 
 .featured-properties {
   padding: 80px 8%;
-  background: white;
+  background: lightgray;
 }
 
 .featured-properties h2 {
@@ -127,7 +127,7 @@
 
 .why-us {
   padding: 80px 8%;
-  background: #f8f9fa;
+  background: lightgrey;
 }
 
 .why-us h2 {
@@ -165,7 +165,7 @@
 
 .services {
   padding: 80px 8%;
-  background: white;
+  background:lightgray;
 }
 
 .services h2 {
@@ -199,7 +199,7 @@
 
 .agents {
   padding: 80px 8%;
-  background: #f8f9fa;
+  background: lightgray;
 }
 
 .agents h2 {
@@ -245,7 +245,7 @@
 
 .testimonial {
   padding: 80px 8%;
-  background: white;
+  background: lightgray;
 }
 
 .testimonial h2 {

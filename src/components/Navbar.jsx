@@ -15,7 +15,7 @@ function Navbar() {
         zIndex: "1000",
       }}
     >
-      <h2>🏠 Smart Dream  Homes</h2>
+      <h2>🏠 Smart Logix  Homes</h2>
 
       <ul
         style={{

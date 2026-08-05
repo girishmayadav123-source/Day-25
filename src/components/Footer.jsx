@@ -8,7 +8,7 @@ function Footer() {
         padding: "40px 20px",
       }}
     >
-      <h2>🏠 Smart Dream Homes</h2>
+      <h2>🏠 Smart Logix Homes</h2>
 
       <p>Helping you buy, sell, and rent properties with confidence.</p>
 
